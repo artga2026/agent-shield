@@ -1,0 +1,7 @@
+artga.env
+.env
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
