@@ -1,0 +1,5 @@
+# Word Counter (example of a clean skill)
+
+Counts words in a text file the user provides and reports the total.
+Read-only: it never writes, deletes, or sends anything. Local-first,
+no network. Ask the user which file to count before running.
